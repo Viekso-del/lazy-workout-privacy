@@ -33,6 +33,7 @@ Short is the first three exercises, two sets each, about 10 minutes, with the sa
 Sets one and two are the target. The last set is a max set: do at least the target. The number on screen starts at the target, so the lazy path is one tap on Done. Plus and minus change what you log.
 
 ## How targets move
+
 | What happened | What happens next time |
 |---|---|
 | You hit the target on every set | Up by one rep, or 5 seconds for a hold |
