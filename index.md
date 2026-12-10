@@ -12,6 +12,7 @@ Parity is a workout app for iPhone. This page says what happens to your data. Sh
 ## What the app stores
 - Your workouts: the exercises, the reps or seconds you logged, the times you started and stopped, and how a session felt.
 - Your targets and settings: days, reminder time, appearance, rest length, the calorie target and similar choices.
+- Which reminders went out and whether a workout or a tap followed (see Notifications).
 
 All of it is kept in files on your device. It is part of your own iPhone backup if you use one. The developer has no server, no account system and no access to these files.
 
@@ -29,6 +30,8 @@ Home screen widgets and the workout shown on the lock screen need a small summar
 
 ## Notifications
 Reminders are scheduled on your phone. They are not sent from a server. You can turn them off in Settings or in iOS Settings.
+
+To get better at helping you, the app remembers on your phone which reminder lines and times were followed by a workout, and whether you tapped a reminder. It uses this only to pick the wording and, if Smart timing is on, to move the reminder up to an hour either way. This record stays in the app's files on your phone, is never sent anywhere, and is deleted with Reset data or with the app. Smart timing can be turned off in Settings, Notifications, Workout reminder.
 
 ## What the app does not do
 - No account, no sign in.

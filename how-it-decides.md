@@ -55,9 +55,14 @@ Today shows an estimate. It starts from a formula (a few seconds a rep, the plan
 
 The clock starts at your first set, not when you open the app. It stops at your last Done, not at the slide. A pause of 10 minutes or more is subtracted.
 
+## When it reminds you
+Reminders follow the due date, at the time you chose. Never on a day you already trained, a day you tapped Rest today, or while a workout is in progress. At most two a day, and they stop after three ignored days until you open the app.
+
+Within those rules, reminders learn on your phone. For each one the app notes the line it sent, the time, and whether a workout followed that day. It mostly sends the lines that worked best for you, and about one time in five tries another, so it keeps up when your habits change. Older results count less. With Smart timing on, it also tries the reminder up to an hour earlier or later, and half an hour before the time you usually start, and keeps the times that lead to a workout. This is simple counting, kept in the app's own files, and nothing is sent anywhere.
+
 ## What it does not do
 - No AI, no machine learning model, no online lookup.
-- No random choices.
+- No random choices in your plan. The only variety is in which reminder line or time goes out, as above.
 - No account, no data sent anywhere.
 
 The rules are covered by automated tests, including the guarantees above: the push and pull balance, the six workout coverage, how every target moves, and the due dates.
