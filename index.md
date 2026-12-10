@@ -49,6 +49,6 @@ The app is not directed at children. It does not knowingly collect data from any
 If this policy changes, the new version will be published at this address with a new date.
 
 ## Contact
-Questions about this policy or the app: open an issue at https://github.com/Viekso-del/lazy-workout-privacy/issues
+Questions about this policy or the app: write to kim@bazaprod.com. You can also open an issue at https://github.com/Viekso-del/lazy-workout-privacy/issues
 
-Issues there are public. Please do not put health details or personal information in one.
+Issues there are public. Please do not put health details or personal information in one, and use email for anything private.
