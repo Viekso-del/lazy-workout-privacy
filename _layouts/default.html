@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} | Parity</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="icon" href="{{ '/assets/icon.png' | relative_url }}">
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#f5f5f3;--fg:#161616;--dim:#6b6b68;--rule:#d9d9d5;--btn:#161616;--btnfg:#f5f5f3}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1c1e;--fg:#ededed;--dim:#98989a;--rule:#333335;--btn:#ededed;--btnfg:#1c1c1e}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;-webkit-font-smoothing:antialiased}
+.wrap{max-width:680px;margin:0 auto;padding:28px 24px 72px}
+header{display:flex;align-items:center;justify-content:space-between;padding-bottom:20px;border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:12px;color:var(--fg);text-decoration:none;font-weight:600}
+.brand img{width:32px;height:32px;border-radius:8px;display:block}
+nav{display:flex;gap:20px;font-size:13px}
+nav a{color:var(--dim);text-decoration:none}
+nav a:hover,nav a[aria-current]{color:var(--fg)}
+h1{font-size:clamp(28px,6vw,40px);line-height:1.15;letter-spacing:-.02em;margin:56px 0 12px;font-weight:600}
+h1+p{color:var(--dim)}
+h2{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin:48px 0 12px;padding-top:20px;border-top:1px solid var(--rule)}
+p,li{margin:0 0 12px}
+ul,ol{padding-left:1.2em;margin:0 0 12px}
+li::marker{color:var(--dim)}
+a{color:var(--fg);text-underline-offset:3px;text-decoration-thickness:1px}
+code{font:inherit;background:var(--rule);padding:0 4px}
+footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--rule);color:var(--dim);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--dim)}
+.dots{letter-spacing:.4em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/icon.png' | relative_url }}" alt="">Parity</a>
+<nav>
+<a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Privacy</a>
+<a href="{{ '/how-it-decides' | relative_url }}"{% if page.url contains 'how-it-decides' %} aria-current="page"{% endif %}>How it decides</a>
+</nav>
+</header>
+<main>
+{{ content }}
+</main>
+<footer>
+<span>Parity. No AI, no account, no tracking.</span>
+<a href="https://github.com/Viekso-del/lazy-workout-privacy/issues">Contact</a>
+</footer>
+</div>
+</body>
+</html>
