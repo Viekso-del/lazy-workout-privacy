@@ -8,53 +8,51 @@
 <link rel="icon" href="{{ '/assets/icon.png' | relative_url }}">
 <meta name="color-scheme" content="light dark">
 <style>
-/* Layout: one narrow column, mono type, hairline rules. Hierarchy: title, dim date, lead, labelled sections. */
+/* Layout: the app's own screen. One narrow column, regular-weight mono, two tones of text, dark rounded button, word-and-dots footer. */
 :root{
-  --bg:#f5f5f3; --fg:#161616; --dim:#6b6b68; --rule:#d9d9d5; --tint:#ebebe8;
+  --bg:#f5f5f3; --fg:#161616; --dim:#8a8a86; --rule:#dcdcd8; --btn:#161616; --btnfg:#f5f5f3;
   --font:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
-  --s1:4px; --s2:8px; --s3:16px; --s4:24px; --s5:40px; --s6:64px;
+  --s2:8px; --s3:16px; --s4:24px; --s5:40px; --s6:72px;
   color-scheme:light;
 }
-@media (prefers-color-scheme:dark){:root{--bg:#1c1c1e;--fg:#ededed;--dim:#98989a;--rule:#333335;--tint:#2a2a2c;color-scheme:dark}}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1c1e;--fg:#ededed;--dim:#8e8e90;--rule:#333335;--btn:#ededed;--btnfg:#1c1c1e;color-scheme:dark}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 var(--font);-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
-.wrap{max-width:660px;margin:0 auto;padding:var(--s4) var(--s4) var(--s6)}
-header{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);padding-bottom:var(--s3);border-bottom:1px solid var(--rule)}
-.brand{display:flex;align-items:center;gap:12px;color:var(--fg);text-decoration:none;font-weight:600}
-.brand img{width:32px;height:32px;border-radius:8px;display:block}
-nav{display:flex;gap:var(--s4);font-size:13px}
-nav a{color:var(--dim);text-decoration:none;padding:var(--s2) 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
-nav a:hover{color:var(--fg)}
-nav a[aria-current]{color:var(--fg);border-bottom-color:var(--fg)}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 var(--font);font-weight:400;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+.wrap{max-width:560px;min-height:100vh;margin:0 auto;padding:var(--s4) var(--s4) var(--s5);display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:12px;color:var(--dim);font-size:13px}
+header a{display:flex;align-items:center;gap:12px;color:var(--dim);text-decoration:none}
+header img{width:28px;height:28px;border-radius:7px;display:block}
 a:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
-main{display:block;margin-top:var(--s6)}
+main{display:block;margin-top:var(--s6);flex:1}
 main>*+*{margin-top:var(--s3)}
-h1{font-size:clamp(28px,7vw,42px);line-height:1.12;letter-spacing:-.025em;font-weight:600;margin:0;text-wrap:balance}
-h1+p{margin-top:var(--s3);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
-h1+p+p{margin-top:var(--s4);font-size:18px;line-height:1.55;max-width:34em;text-wrap:pretty}
-h2{margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid var(--rule);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--dim)}
-h2+*{margin-top:var(--s3)}
-p,ul,ol{margin-bottom:0;max-width:60ch;text-wrap:pretty}
+h1{font-size:clamp(30px,8vw,40px);line-height:1.2;letter-spacing:-.02em;font-weight:400;margin:0;text-wrap:balance}
+h1+p{margin-top:var(--s2);font-size:13px;color:var(--dim)}
+h1+p+p{margin-top:var(--s4);font-size:19px;line-height:1.55;color:var(--dim);text-wrap:pretty}
+h2{margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid var(--rule);font-size:15px;font-weight:600}
+h2+*{margin-top:var(--s2)}
+p,ul,ol{margin-bottom:0;text-wrap:pretty}
 ul,ol{padding-left:1.3em}
 li+li{margin-top:var(--s2)}
 li::marker{color:var(--dim)}
 a{color:var(--fg);text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:var(--dim);transition:text-decoration-color .2s}
 a:hover{text-decoration-color:var(--fg)}
-table{display:block;overflow-x:auto;max-width:100%}
-table{width:100%;border-collapse:collapse;font-size:14px}
+table{display:block;overflow-x:auto;max-width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--rule)}
-th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:var(--dim)}
+th{font-size:13px;font-weight:400;color:var(--dim)}
 tr:last-child td{border-bottom:0}
-footer{margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid var(--rule);color:var(--dim);font-size:13px;display:flex;justify-content:space-between;gap:var(--s3);flex-wrap:wrap}
-footer a{color:var(--dim)}
-/* Motion: one settle on load. Everything is readable at rest; the animation only starts from a faint, offset state. */
-@keyframes settle{from{opacity:.0;transform:translateY(10px)}to{opacity:1;transform:none}}
-@keyframes fill{from{background:transparent}to{background:var(--fg)}}
-.dots{display:inline-flex;gap:6px;margin-left:var(--s3)}
-.dots i{width:8px;height:8px;border-radius:50%;border:1px solid var(--fg);background:var(--fg);animation:fill .4s both}
-.dots i:nth-child(2){animation-delay:.15s}
-.dots i:nth-child(3){animation-delay:.3s}
+.next{display:flex;align-items:center;justify-content:space-between;margin-top:var(--s6);padding:0 22px;height:60px;border-radius:14px;background:var(--btn);color:var(--btnfg);text-decoration:none;font-size:15px;transition:transform .15s,opacity .15s}
+.next:hover{opacity:.92}
+.next:active{transform:scale(.985)}
+.next:focus-visible{outline-color:var(--fg)}
+.tabs{display:flex;align-items:center;gap:var(--s3);margin-top:var(--s4);font-size:14px;height:32px}
+.tabs b{font-weight:600}
+.tabs a{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;margin:0 -8px;text-decoration:none}
+.tabs a i{display:block;width:10px;height:10px;border-radius:50%;border:1.5px solid var(--dim);transition:background .2s,border-color .2s}
+.tabs a:hover i{background:var(--fg);border-color:var(--fg)}
+.small{margin-top:var(--s3);color:var(--dim);font-size:12px}
+.small a{color:var(--dim)}
+@keyframes settle{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:no-preference){
   main>*{animation:settle .5s cubic-bezier(.2,.7,.2,1) both}
   main>*:nth-child(1){animation-delay:.02s}
@@ -62,26 +60,22 @@ footer a{color:var(--dim)}
   main>*:nth-child(3){animation-delay:.14s}
   main>*:nth-child(n+4){animation-delay:.2s}
 }
-@media (prefers-reduced-motion:reduce){.dots i{animation:none}}
-@media (max-width:420px){.wrap{padding:var(--s3) 16px var(--s5)}main{margin-top:var(--s5)}nav{gap:var(--s3)}}
+@media (max-width:420px){.wrap{padding:var(--s3) 20px var(--s4)}main{margin-top:var(--s5)}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-<a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/icon.png' | relative_url }}" alt="">Parity<span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></a>
-<nav>
-<a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Privacy</a>
-<a href="{{ '/how-it-decides' | relative_url }}"{% if page.url contains 'how-it-decides' %} aria-current="page"{% endif %}>How it decides</a>
-</nav>
+<a href="{{ '/' | relative_url }}"><img src="{{ '/assets/icon.png' | relative_url }}" alt="">Parity</a>
 </header>
 <main>
 {{ content }}
+{% if page.url == '/' %}<a class="next" href="{{ '/how-it-decides' | relative_url }}"><span>How it decides</span><span aria-hidden="true">&rarr;</span></a>{% else %}<a class="next" href="{{ '/' | relative_url }}"><span>Privacy policy</span><span aria-hidden="true">&rarr;</span></a>{% endif %}
 </main>
-<footer>
-<span>Parity. No AI, no account, no tracking.</span>
-<a href="https://github.com/Viekso-del/lazy-workout-privacy/issues">Contact</a>
-</footer>
+<nav class="tabs" aria-label="Pages">
+{% if page.url == '/' %}<b>Privacy</b><a href="{{ '/how-it-decides' | relative_url }}" aria-label="How it decides"><i></i></a>{% else %}<a href="{{ '/' | relative_url }}" aria-label="Privacy"><i></i></a><b>How it decides</b>{% endif %}
+</nav>
+<p class="small">Parity. No AI, no account, no tracking. <a href="https://github.com/Viekso-del/lazy-workout-privacy/issues">Contact</a></p>
 </div>
 </body>
 </html>
