@@ -5,9 +5,14 @@ title: Privacy Policy
 
 # Privacy Policy for Parity
 
-Last updated: 10 December 2026
+Last updated: 18 December 2026
 
 Parity is a workout app for iPhone. This page says what happens to your data. Short version: it stays on your phone. The developer never receives it.
+
+## Who publishes this app
+Parity is published by **BAZA PRODUCTION s. r. o.**, a limited liability company with its registered office at Gorkého 205/3, 811 01 Bratislava - mestská časť Staré Mesto, Slovak Republic, Company ID (IČO) 57 656 142, registered in the Commercial Register of the Municipal Court Bratislava III, Section Sro, Insert No. 200079/B. The app is published through its BAZA DEVELOPERS division. Where this page says "the developer", it means BAZA PRODUCTION s. r. o.
+
+BAZA PRODUCTION s. r. o. is the controller of any personal data described on this page. Its general privacy policy for its websites and other products is at <https://bazaproduction.com/legal/privacy-policy/>. This page is the privacy notice for the Parity app.
 
 ## What the app stores
 - Your workouts: the exercises, the reps or seconds you logged, the times you started and stopped, and how a session felt.
@@ -39,6 +44,8 @@ Reminders are scheduled on your phone. They are not sent from a server. You can 
 ## Your rights
 The developer holds none of your data, so there is nothing for the developer to look up, export or delete for you. Everything is on your device and under your control.
 
+You have the right to complain to the Office for Personal Data Protection of the Slovak Republic, Hraničná 12, 820 07 Bratislava 27, <https://dataprotection.gov.sk>, or to the data protection authority in the EU country where you live or work.
+
 ## Deleting your data
 Settings, Reset data deletes the workout files and the widget summary from your phone. Deleting the app does the same. Data already saved in Apple Health stays there until you remove it in the Health app.
 
@@ -52,3 +59,5 @@ If this policy changes, the new version will be published at this address with a
 Questions about this policy or the app: write to kim@bazaprod.com. You can also open an issue at https://github.com/Viekso-del/lazy-workout-privacy/issues
 
 Issues there are public. Please do not put health details or personal information in one, and use email for anything private.
+
+You can also write to BAZA PRODUCTION s. r. o. at its registered office: Gorkého 205/3, 811 01 Bratislava - mestská časť Staré Mesto, Slovak Republic.
