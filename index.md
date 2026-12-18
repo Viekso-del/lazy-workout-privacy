@@ -1,8 +1,14 @@
 # Privacy Policy for Lazy Workout
 
-Last updated: 2 December 2026
+Last updated: 18 December 2026
 
 Lazy Workout is a workout app for iPhone. This page says what happens to your data. Short version: it stays on your phone.
+
+## Who publishes this app
+
+Lazy Workout is published by **BAZA PRODUCTION s. r. o.**, a limited liability company with its registered office at Gorkého 205/3, 811 01 Bratislava - mestská časť Staré Mesto, Slovak Republic, Company ID (IČO) 57 656 142, registered in the Commercial Register of the Municipal Court Bratislava III, Section Sro, Insert No. 200079/B. The app is published through its BAZA DEVELOPERS division. Where this page says "the developer", it means BAZA PRODUCTION s. r. o.
+
+BAZA PRODUCTION s. r. o. is the controller of any personal data described on this page. Its general privacy policy for its websites and other products is at <https://bazaproduction.com/legal/privacy-policy/>. This page is the privacy notice for the Lazy Workout app.
 
 ## What the app stores
 
@@ -47,3 +53,7 @@ If this policy changes, the new version will be published at this address with a
 ## Contact
 
 Questions about this policy or the app: open an issue at <https://github.com/Viekso-del/lazy-workout-privacy/issues>
+
+You can also write to BAZA PRODUCTION s. r. o. at its registered office: Gorkého 205/3, 811 01 Bratislava - mestská časť Staré Mesto, Slovak Republic.
+
+You have the right to complain to the Office for Personal Data Protection of the Slovak Republic, Hraničná 12, 820 07 Bratislava 27, <https://dataprotection.gov.sk>, or to the data protection authority in the EU country where you live or work.
