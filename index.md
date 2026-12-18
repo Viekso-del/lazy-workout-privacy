@@ -5,7 +5,7 @@ title: Privacy Policy
 
 # Privacy Policy for Parity
 
-Last updated: 10 December 2026
+Last updated: 18 December 2026
 
 Parity is a workout app for iPhone. This page says what happens to your data. Short version: it stays on your phone. The developer never receives it.
 
@@ -26,6 +26,9 @@ Health data is used only to show you your own numbers on your phone. It is not c
 
 ## Widgets and the lock screen
 Home screen widgets and the workout shown on the lock screen need a small summary of your data: today's plan, this week's days, rep counts, and, if you use them, your body weight and calories for today. The app saves that summary on your phone, in a space shared only between the app and its own widgets. It never leaves the phone.
+
+## Purchases
+From version 1.1 Parity is free to download, with a monthly or yearly subscription or a one-time lifetime unlock after the first free workouts. Purchases are handled entirely by Apple through the App Store. The app checks on your phone which plan your Apple ID owns; it never sees your payment details and sends nothing to the developer. You can manage or cancel a subscription in iOS Settings, under your Apple ID, Subscriptions.
 
 ## Notifications
 Reminders are scheduled on your phone. They are not sent from a server. You can turn them off in Settings or in iOS Settings.
